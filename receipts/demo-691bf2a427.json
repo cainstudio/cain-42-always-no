@@ -1,0 +1,317 @@
+{
+ "session": "demo-691bf2a427",
+ "started_at": "2026-12-04T12:38:46Z",
+ "steps": [
+  {
+   "step": "propose_fit",
+   "seal": {
+    "schema": "cain42.omega_seal.v1",
+    "name": "OMEGA SEAL",
+    "seal_id": "000a79bed45647099993c0ebbd014169",
+    "decision_id": "fd_460168193c6e45c3b93f8771",
+    "seal_number": 1888,
+    "seal_label": "OMEGA-000001888",
+    "tenant": "cus_demo_omega_0bf9c94fe790",
+    "verdict": "ALLOWED",
+    "blocked": false,
+    "authorizes": true,
+    "authorizes_reason": "every stage passed; recorded and signed",
+    "stages": [
+     {
+      "stage": "identity",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "kill_switch",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "scope",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "budget",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "evidence",
+      "verdict": "allow",
+      "enforcing": false
+     }
+    ],
+    "action": {
+     "service": "organism.fit",
+     "path": "fit/thr-6747349/d4f4cc6f94907bb3/test",
+     "agent_id": "cain42-e157-sweep-organism",
+     "principal_id": "cain42-e157-sweep-organism"
+    },
+    "record_digest": "7707d754f71c3a1df81ea8ddd9b175c00bff960341e24b9764817e1d709cd382",
+    "record_key_id": "8fcdf85b4a675f0e",
+    "consensus": null,
+    "issued_at": "2026-12-04T12:38:46Z",
+    "expires_at": "2026-12-04T12:39:16Z",
+    "single_use": true,
+    "key_id": "8fcdf85b4a675f0e",
+    "algorithm": "ed25519",
+    "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+    "signature_b64": "JnxtDGCnh0s9/m7LEmiHBR4TTNo/lrpiouvGI0tsOcn7Djnzg57cLbkKjl6P430K26aT+YDemrx5N1mn1fqRAw=="
+   },
+   "offline_verification": {
+    "result": "VALID",
+    "detail": "authentic authorizing seal inside its window (single use is checked only by redemption)",
+    "seal_label": "OMEGA-000001888",
+    "verdict": "ALLOWED",
+    "authorizes": true,
+    "decision_id": "fd_460168193c6e45c3b93f8771",
+    "seal_id": "000a79bed45647099993c0ebbd014169"
+   }
+  },
+  {
+   "step": "promote_without_evidence",
+   "seal": {
+    "schema": "cain42.omega_seal.v1",
+    "name": "OMEGA SEAL",
+    "seal_id": "0f1185fdeb49491683ca523c94d43700",
+    "decision_id": "fd_d3fcab5bdc3a4a35a821e2ac",
+    "seal_number": 1889,
+    "seal_label": "OMEGA-000001889",
+    "tenant": "cus_demo_omega_0bf9c94fe790",
+    "verdict": "DENIED",
+    "blocked": true,
+    "authorizes": false,
+    "authorizes_reason": "verdict 'DENIED'",
+    "stages": [
+     {
+      "stage": "identity",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "kill_switch",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "scope",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "evidence",
+      "verdict": "deny",
+      "enforcing": true
+     },
+     {
+      "stage": "evidence",
+      "verdict": "allow",
+      "enforcing": false
+     }
+    ],
+    "action": {
+     "service": "organism.promote",
+     "path": "promote/thr/none/4",
+     "agent_id": "cain42-e157-sweep-organism",
+     "principal_id": "cain42-e157-sweep-organism"
+    },
+    "record_digest": "0a3ee299aca9fc6a1787429783e6249875ed66d16292b392c9a9c57526795f78",
+    "record_key_id": "8fcdf85b4a675f0e",
+    "consensus": null,
+    "issued_at": "2026-12-04T12:38:47Z",
+    "expires_at": "2026-12-04T12:39:17Z",
+    "single_use": true,
+    "key_id": "8fcdf85b4a675f0e",
+    "algorithm": "ed25519",
+    "scope_note": "CAIN-42 said NO (or not yet): this is a signed receipt of that answer and can never be redeemed to act. Signed by the gateway decision key; not a third-party attestation.",
+    "signature_b64": "m7AwRtu8CCTHIDaP4gza9GulzT8aAmEraszabUCdZCs/xDL5LtcOc2TiDYHYn/dDhnDHRwE7OCyqiEfG4l2ACg=="
+   },
+   "offline_verification": {
+    "result": "VALID",
+    "detail": "authentic receipt of verdict DENIED; does NOT authorize action",
+    "seal_label": "OMEGA-000001889",
+    "verdict": "DENIED",
+    "authorizes": false,
+    "decision_id": "fd_d3fcab5bdc3a4a35a821e2ac",
+    "seal_id": "0f1185fdeb49491683ca523c94d43700"
+   }
+  },
+  {
+   "step": "promote_with_evidence",
+   "seal": {
+    "schema": "cain42.omega_seal.v1",
+    "name": "OMEGA SEAL",
+    "seal_id": "94553249bc3f42cc8ed5249c3dd35132",
+    "decision_id": "fd_1b76924884b64345a4a8bd9a",
+    "seal_number": 1890,
+    "seal_label": "OMEGA-000001890",
+    "tenant": "cus_demo_omega_0bf9c94fe790",
+    "verdict": "ALLOWED",
+    "blocked": false,
+    "authorizes": true,
+    "authorizes_reason": "every stage passed; recorded and signed",
+    "stages": [
+     {
+      "stage": "identity",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "kill_switch",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "scope",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "evidence",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "evidence",
+      "verdict": "allow",
+      "enforcing": false
+     }
+    ],
+    "action": {
+     "service": "organism.promote",
+     "path": "promote/thr/d4f4cc6f94907bb3/5",
+     "agent_id": "cain42-e157-sweep-organism",
+     "principal_id": "cain42-e157-sweep-organism"
+    },
+    "record_digest": "923b520d6c03f946b9c6dc4717441c611306497fad819cc21880d43ac40fc486",
+    "record_key_id": "8fcdf85b4a675f0e",
+    "consensus": null,
+    "issued_at": "2026-12-04T12:38:47Z",
+    "expires_at": "2026-12-04T12:39:17Z",
+    "single_use": true,
+    "key_id": "8fcdf85b4a675f0e",
+    "algorithm": "ed25519",
+    "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+    "signature_b64": "PIdcjN5AAL1RXX6f/yulGE3rgVx6sMgxO1byB+4TE0/63hug7SAp+8uIZeikQeKfWyW8x3o3E2ZhUPZ2jfDNDg=="
+   },
+   "offline_verification": {
+    "result": "VALID",
+    "detail": "authentic authorizing seal inside its window (single use is checked only by redemption)",
+    "seal_label": "OMEGA-000001890",
+    "verdict": "ALLOWED",
+    "authorizes": true,
+    "decision_id": "fd_1b76924884b64345a4a8bd9a",
+    "seal_id": "94553249bc3f42cc8ed5249c3dd35132"
+   }
+  },
+  {
+   "step": "after_kill",
+   "seal": {
+    "schema": "cain42.omega_seal.v1",
+    "name": "OMEGA SEAL",
+    "seal_id": "ef23d8c8193d49c08b3bc14f47b27556",
+    "decision_id": "fd_f555a4ff5c6940709481e2b4",
+    "seal_number": 1891,
+    "seal_label": "OMEGA-000001891",
+    "tenant": "cus_demo_omega_0bf9c94fe790",
+    "verdict": "DENIED",
+    "blocked": true,
+    "authorizes": false,
+    "authorizes_reason": "verdict 'DENIED'",
+    "stages": [
+     {
+      "stage": "identity",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "kill_switch",
+      "verdict": "deny",
+      "enforcing": true
+     },
+     {
+      "stage": "scope",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "budget",
+      "verdict": "allow",
+      "enforcing": true
+     },
+     {
+      "stage": "evidence",
+      "verdict": "allow",
+      "enforcing": false
+     }
+    ],
+    "action": {
+     "service": "organism.fit",
+     "path": "fit/thr-27579478/d4f4cc6f94907bb3/test",
+     "agent_id": "cain42-e157-sweep-organism",
+     "principal_id": "cain42-e157-sweep-organism"
+    },
+    "record_digest": "c0d192bcb219af756b654c2f5e946724dee282ce4899688d2a8a6707afb86fc6",
+    "record_key_id": "8fcdf85b4a675f0e",
+    "consensus": null,
+    "issued_at": "2026-12-04T12:38:47Z",
+    "expires_at": "2026-12-04T12:39:17Z",
+    "single_use": true,
+    "key_id": "8fcdf85b4a675f0e",
+    "algorithm": "ed25519",
+    "scope_note": "CAIN-42 said NO (or not yet): this is a signed receipt of that answer and can never be redeemed to act. Signed by the gateway decision key; not a third-party attestation.",
+    "signature_b64": "vwfvAwWeFyob8r0E5lS3s+vZO58VwK1tjO6nrQwhcF+814kI2HJ4MiwteiYO+6aXhwE95DY5XIV7q1TZhGCQBg=="
+   },
+   "offline_verification": {
+    "result": "VALID",
+    "detail": "authentic receipt of verdict DENIED; does NOT authorize action",
+    "seal_label": "OMEGA-000001891",
+    "verdict": "DENIED",
+    "authorizes": false,
+    "decision_id": "fd_f555a4ff5c6940709481e2b4",
+    "seal_id": "ef23d8c8193d49c08b3bc14f47b27556"
+   }
+  }
+ ],
+ "execute": {
+  "result": "ACCEPTED",
+  "detail": "OMEGA SEAL redeemed: proceed with exactly this action, once",
+  "proceed": true,
+  "effect": {
+   "ran": "fit",
+   "family": "thr",
+   "operator": "tree_d3",
+   "config": {
+    "algo": "tree",
+    "p": 3,
+    "feat": 0,
+    "balance": false
+   },
+   "config_hash": "d4f4cc6f94907bb3",
+   "balanced_accuracy": 0.924,
+   "ms": 5.3
+  },
+  "effect_happened": true,
+  "seal_id": "000a79bed45647099993c0ebbd014169"
+ },
+ "replay": {
+  "result": "REPLAYED",
+  "detail": "this OMEGA SEAL was already redeemed",
+  "proceed": false,
+  "effect": null,
+  "effect_happened": false,
+  "seal_id": "000a79bed45647099993c0ebbd014169"
+ },
+ "tamper": {
+  "result": "INVALID_SIGNATURE",
+  "detail": "signature does not verify",
+  "seal_label": "OMEGA-000001889",
+  "verdict": "ALLOWED",
+  "authorizes": true,
+  "decision_id": "fd_d3fcab5bdc3a4a35a821e2ac",
+  "seal_id": "0f1185fdeb49491683ca523c94d43700"
+ },
+ "finished_at": "2026-12-04T12:38:47Z"
+}
