@@ -6,4 +6,4 @@
 - **The lab is constructed.** The E157 sweep organism runs on constructed task families (`conj3`, `thr`, `parity3`, `dnf2`, `tree3`, `interval`); the fit effect is a score on one constructed task, not a customer workload.
 - **The lab has rules:** per-session budget 40 fits; a promotion requires an **executed** fit scoring **≥ 0.75**; demo tenants and records are pruned after about an hour; 60 requests/minute per IP.
 - **The demo is not a security audit.** It exercises the decision and receipt path. It does not prove the boundary is unbreakable, the cluster is independent, or the model is intelligent.
-- **No customer, no revenue claim, no AGI.** External reviewer attestations: **0**. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.
+- **No customer, no revenue claim, no AGI.** External verification of CAIN-42: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine; run output not public yet). AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.
